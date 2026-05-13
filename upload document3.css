@@ -1,0 +1,206 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header Styles */
+.header {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Content Area */
+.content {
+    max-width: 780px; /* Batas lebar untuk konten */
+    margin: 40px auto; /* Pusatkan konten */
+    padding: 20px;
+    background-color: white; /* Putih untuk konten */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Input Label */
+label {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* File Input */
+input[type="file"] {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+input[type="file"]:hover,
+input[type="file"]:focus {
+    border-color: #097eec; /* Warna border saat hover */
+    background-color: #fff3e5; /* Background lebih terang saat hover */
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+    width: 100%;
+    max-width: 200px; /* Batas lebar tombol */
+}
+
+input[type="submit"]:hover {
+    background-color: #e65c1c; /* Warna gelap saat hover */
+}
+
+
+/* Table Styles */
+.table-container table td {
+    max-width: 400px; /* Sesuaikan lebar yang diinginkan */
+    white-space: nowrap;
+    overflow: hidden;
+    overflow-x: auto;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #4b6cb7;
+    color: white;
+    font-weight: bold;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+table tr:nth-child(even) td {
+    background-color: #f1f1f1;
+}
+
+
+.table-container .button {
+    background: linear-gradient(135deg, #4CAF50, #66BB6A);
+    color: white;
+    padding: 8px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.table-container .button:hover {
+    background-color: #45a049;
+    transform: translateY(-3px);
+}
+/* Adjust Form Input Sizes */
+form input[type="number"], 
+form select {
+    width: 80%; /* Sesuaikan lebar form */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+form input[type="text"]:hover,
+form input[type="text"]:focus,
+form input[type="password"]:hover,
+form input[type="password"]:focus,
+form input[type="email"]:hover,
+form input[type="email"]:focus,
+form input[type="date"]:hover,
+form input[type="date"]:focus,
+form select:hover,
+form select:focus {
+    border-color: #6a11cb;
+    background-color: #e9f0ff;
+    outline: none;
+}
+
+/* Adjust Button */
+form button,
+input[type="submit"] {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+form button:hover,
+input[type="submit"]:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+form button:focus,
+input[type="submit"]:focus {
+    outline: none;
+}
+/* Footer Styles */
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: calc(116% - 250px);
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .content {
+        margin: 20px; /* Mengurangi margin pada layar kecil */
+    }
+}

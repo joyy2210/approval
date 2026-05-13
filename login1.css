@@ -1,0 +1,144 @@
+    /* login.css */
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #2b5876, #4e4376);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        overflow: hidden;
+    }
+
+    form {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 0px 35px;
+        border-radius: 16px;
+        box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.2);
+        width: 350px;
+        text-align: center;
+        animation: fadeIn 0.7s ease-in-out;
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s;
+    }
+
+    form:hover {
+        transform: translateY(-10px);
+    }
+    /* Styling title text */
+    h2 {
+        font-size: 32px;
+        font-weight: bold;
+        font-style: italic;
+        color: #333;
+        margin-bottom: 30px;
+    }
+    .login-text,
+    .register-text {
+        margin-bottom: 30px;
+        color: #333;
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 1.5px;
+    }
+
+    input[type="text"], 
+    input[type="password"],
+    input[type="email"] {
+        width: 100%;
+        padding: 16px;
+        margin: 12px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        box-sizing: border-box;
+        font-size: 16px;
+        transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    input[type="text"]:focus, 
+    input[type="password"]:focus,
+    input[type="email"]:focus {
+        border-color: #2b5876;
+        box-shadow: 0 0 10px rgba(43, 88, 118, 0.4);
+        outline: none;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+        background-color: #2b5876;
+        color: white;
+        padding: 14px 0;
+        margin: 16px 0;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: bold;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button[type="submit"]:hover {
+        background-color: #1e3b5a;
+        transform: translateY(-3px);
+    }
+
+    button[type="submit"]:active {
+        transform: translateY(1px);
+    }
+
+    p {
+        font-size: 16px;
+        color: #666;
+    }
+
+    p.error {
+        color: #e74c3c;
+    }
+
+    a {
+        color: #2b5876;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 480px) {
+        form {
+            width: 85%;
+            padding: 35px;
+        }
+
+        .login-text,
+        .register-text {
+            font-size: 24px;
+        }
+
+        input[type="text"], 
+        input[type="password"],
+        input[type="email"] {
+            padding: 14px;
+            font-size: 15px;
+        }
+
+        button[type="submit"] {
+            padding: 12px 18px;
+            font-size: 16px;
+        }
+    }
+
+    /* Animation */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }

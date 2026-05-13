@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Kontainer Akun */
+.account-container {
+    width: 100%; 
+    max-width: 500px;
+    padding: 20px;
+}
+
+.account-container h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Kartu Profil */
+.profile-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-header h2 {
+    font-size: 18px;
+    color: #d9534f;
+    margin: 0;
+}
+
+/* Tombol Ubah */
+.ubah-btn {
+    background-color: #d9534f;
+    color: white;
+    padding: 8px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.ubah-btn:hover {
+    background-color: #c9302c;
+}
+
+/* Info Profil */
+.profile-info p {
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+.profile-info strong {
+    color: #333;
+}
+
+/* Link Email */
+.profile-links a {
+    color: #d9534f;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin: 5px 0;
+    transition: color 0.3s;
+}
+
+.profile-links a:hover {
+    color: #c9302c;
+    text-decoration: underline;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .account-container {
+        padding: 10px;
+    }
+
+    .profile-card {
+        padding: 15px;
+    }
+
+    .ubah-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .profile-header h2 {
+        font-size: 16px;
+    }
+
+    .profile-info p {
+        font-size: 13px;
+    }
+}
